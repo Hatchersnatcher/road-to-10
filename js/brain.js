@@ -46,7 +46,7 @@ Brain.system = (r, c, rounds, profile, swings, notes) => `${RULES}
 PLAYER: index ${profile.index ?? '?'}, goal ${profile.goal?.to ?? '?'} by ${profile.goal?.by || 'summer'}. ${(profile.notes || []).join(' ')}
 ${notes ? `NOTES FROM CLAUDE, dated ${notes.date}. Claude has read the full history, so give these real weight:\n${Share.words(notes, r.courseId)}` : 'NOTES FROM CLAUDE: none yet.'}
 ${Brain.season(rounds, profile, swings, r.id)}
-COURSE: ${c.name}, ${r.tee} tees, par ${c.par?.join(' ')}. ${c.map ? 'Heights and trees come from a public scan of the ground.' : 'No height map for this course.'}${r.warm != null ? ` The player ${r.warm ? 'warmed up' : 'did not warm up'} today.` : ''}${r.focusIn ? ` Today's focus: ${r.focusIn}` : ''}`;
+COURSE: ${c.name}, ${r.tee} tees, par ${c.par?.join(' ')}. ${c.map ? c.map.coarse ? 'Hills come from a 10 meter height grid; hole shapes were read off satellite pictures, good to 10 or 15 yards. Green slopes are unknown.' : 'Heights and trees come from a public scan of the ground.' : 'No height map for this course.'}${r.warm != null ? ` The player ${r.warm ? 'warmed up' : 'did not warm up'} today.` : ''}${r.focusIn ? ` Today's focus: ${r.focusIn}` : ''}`;
 
 const load = async id => { if (T?.id === id) return T; const d = await Store.blob('thread/' + id); return T = d || {id, sys:'', msgs:[], sent:{}, usd:0, calls:0, tokens:0}; }, saveT = () => Store.putBlob('thread/' + T.id, T).catch(() => {});
 Brain.thread = () => T;

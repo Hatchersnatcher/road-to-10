@@ -31,7 +31,7 @@ Make a separate key just for this app at platform.claude.com and give it its own
 
 ## Where things come from
 
-- Heights, trees, greens and bunkers: US Geological Survey height scans of North Carolina, 2017, public domain.
+- Heights, trees, greens and bunkers: US Geological Survey height scans of North Carolina, 2017, public domain. Talamore uses the coarser national 10 meter set, hole shapes read off satellite pictures, and trees from the canopy height map by Meta and the World Resources Institute (CC BY 4.0).
 - Weather: US National Weather Service. Satellite pictures: NC OneMap and the USGS National Map. All free, no key.
 - Course cards: GolfPass and 18Birdies, read December 2026. Check them against the tee signs.
 - Lettering: Barlow, under the SIL Open Font License in `fonts/`.
