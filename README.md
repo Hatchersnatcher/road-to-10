@@ -14,7 +14,7 @@ A golf caddie that lives on the phone's home screen. Plain files, no build step,
 3. Settings, Pages, Deploy from a branch, `main`, `/ (root)`, Save.
 4. The address is `https://YOUR-NAME.github.io/road-to-10/`.
 
-After changing any file, raise the version near the top of `sw.js` (`road10-2`, `road10-3`), so phones fetch the new one.
+After changing any file, raise the version near the top of `sw.js` (for example from `road10-3` to `road10-4`), so phones fetch the new one.
 
 ## Put it on an iPhone
 
